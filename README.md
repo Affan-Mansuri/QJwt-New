@@ -66,3 +66,7 @@ print(f"Validated user: {payload['sub']}")
 
 ## Verification
 Run tests for any component using the standard test runner for that language (pytest, jest, xunit, maven).
+
+## Author 
+Affan Mansuri
+**LinkedIn:-**: `https://www.linkedin.com/in/affan-mansuri-1b9b4b1b9/`
